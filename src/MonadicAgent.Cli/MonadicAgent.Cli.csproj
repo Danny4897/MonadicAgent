@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>monadic</AssemblyName>
+    <!-- Tool packaging -->
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>monadic</ToolCommandName>
+    <PackageId>MonadicAgent</PackageId>
+    <Version>0.1.0</Version>
+    <Description>MonadicAgent CLI — orchestratore dell'ecosistema MonadicSharp</Description>
+    <Authors>Danny4897</Authors>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MonadicSharp" Version="1.4.0" />
+    <PackageReference Include="System.CommandLine" Version="2.0.0-beta4.22272.1" />
+    <PackageReference Include="Spectre.Console" Version="0.49.1" />
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MonadicAgent.Core\MonadicAgent.Core.csproj" />
+    <ProjectReference Include="..\MonadicAgent.Infrastructure\MonadicAgent.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
